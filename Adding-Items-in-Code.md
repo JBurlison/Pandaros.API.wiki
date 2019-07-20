@@ -1,5 +1,5 @@
 # Basic Items
-To adding items in code is very simple. Just inherit from the CSType class and override the properties you wish to implement. Don't worry about registering the item or anything, Settlers uses reflection to find all items by inheritance and will handle all the registering for you. See [JSON Code samples](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons) for detailed property information.
+To adding items in code is very simple. Just inherit from the CSType class and override the properties you wish to implement. Don't worry about registering the item or anything, Settlers uses reflection to find all items by inheritance and will handle all the registering for you. See [JSON Code samples](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Magic-Items,-Armor-and-Weapons) for detailed property information.
 
 ```csharp
     public class Adamantine : CSType
@@ -44,7 +44,7 @@ It has a name (i usually just make this the item name.) Required science key (it
 ```
 
 ### OpenMenuSettings
-The open menu settings allows the item to open a [Wiki](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON) Only the UIURL and the item name are required.
+The open menu settings allows the item to open a [Wiki](https://github.com/JBurlison/Pandaros.API/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON) Only the UIURL and the item name are required.
 ```csharp
     public class OpenMenuSettings
     {
