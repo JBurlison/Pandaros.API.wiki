@@ -26,8 +26,8 @@ Add the texture for your item!
 ```
 
 ### Step 3
-Add a recipe! Like adding a item to the game, this is done by simply implementing the [ICSRecipie](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/Items/ICSRecipe.cs) interface. 
-Hint: Settlers also has all of the items in settlers and colony survival in its [ColonyBuiltIn](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/ColonyBuiltIn.cs) and [SettlersBuiltin](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/SettlersBuiltin.cs) classes
+Add a recipe! Like adding a item to the game, this is done by simply implementing the [ICSRecipie](https://github.com/JBurlison/Pandaros.API/blob/master/Pandaros.API/Models/ICSRecipe.cs) interface. 
+Hint: Settlers also has all of the items in settlers and colony survival in its [ColonyBuiltIn](https://github.com/JBurlison/Pandaros.API/blob/master/Pandaros.API/ColonyBuiltIn.cs) and [SettlersBuiltin](https://github.com/JBurlison/Pandaros.Settlers/blob/master/Pandaros.Settlers/Pandaros.Settlers/SettlersBuiltin.cs) classes
 ```csharp
 public class MachinistRecipe : ICSRecipe
     {
