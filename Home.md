@@ -7,14 +7,14 @@ That's it! You are ready to go! Pandaros.API will scan each mod for the extensio
 
 Note: You do not have to register your IHappinessCause and IHappinessEffect, Pandaros.API will detect these and load them for you.
 
-* [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.API/wiki/Adding-New-Roaming-Job-Objectives)
+* [Extending the Roaming Job (Machinists type)](https://github.com/JBurlison/Pandaros.API/wiki/Extending-the-Machinist-Job-to-do-more-like-become-an-animal-farmer)
 * [Adding New Roaming Job Objectives](https://github.com/JBurlison/Pandaros.API/wiki/Adding-New-Roaming-Job-Objectives)
-* [Added New Bosses](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-New-Bosses)
-* [Adding Player Magic Items, Armor and Weapons in code](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Items-in-Code)
-* [Multi-Tier Science](https://github.com/JBurlison/Pandaros.Settlers/wiki/Multi-Tier-Science)
-* [Loot Tables](https://github.com/JBurlison/Pandaros.Settlers/wiki/Loot-Tables)
-* [Custom Zombies](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Custom-Zombies)
-* [Animated Objects](https://github.com/JBurlison/Pandaros.Settlers/wiki/Animated-Objects)
+* [Added New Bosses](https://github.com/JBurlison/Pandaros.API/wiki/Adding-New-Bosses)
+* [Adding Player Magic Items, Armor and Weapons in code](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Items-in-Code)
+* [Multi-Tier Science](https://github.com/JBurlison/Pandaros.API/wiki/Multi-Tier-Science)
+* [Loot Tables](https://github.com/JBurlison/Pandaros.API/wiki/Loot-Tables)
+* [Custom Zombies](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Custom-Zombies)
+* [Animated Objects](https://github.com/JBurlison/Pandaros.API/wiki/Animated-Objects)
 
 ### JSON Extensions
 * [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
