@@ -17,10 +17,10 @@ Note: You do not have to register your IHappinessCause and IHappinessEffect, Pan
 * [Animated Objects](https://github.com/JBurlison/Pandaros.API/wiki/Animated-Objects)
 
 ### JSON Extensions
-* [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Functioning-doors-to-JSON)
-* [Adding Ore Layers](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Ore-Layers)
-* [Adding Connected Blocks, Magic Items, Armor and Weapons](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-Magic-Items,-Armor-and-Weapons) - Connected blocks system works similar to minecrafts stair/fence/track..etc.. where blocks auto change based on blocked placed next to them.
-* [Help Menu/In Game Wiki](https://github.com/JBurlison/Pandaros.Settlers/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON)
+* [Adding Functioning Doors](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Functioning-doors-to-JSON)
+* [Adding Ore Layers](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Ore-Layers)
+* [Adding Connected Blocks, Magic Items, Armor and Weapons](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Magic-Items,-Armor-and-Weapons) - Connected blocks system works similar to minecrafts stair/fence/track..etc.. where blocks auto change based on blocked placed next to them.
+* [Help Menu/In Game Wiki](https://github.com/JBurlison/Pandaros.API/wiki/Adding-in-game-Help-menu-for-your-mod-through-JSON)
 
 ### Other points of interest when using Pandaros.API!
 Here are some other features you can use that have plenty of public methods and utilities like creating configuration settings and adding new science and research!
