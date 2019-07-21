@@ -1,5 +1,28 @@
 [Discord](https://discord.gg/XpeGvYW)
 
+API Feature List:
+* Player Magic Items [See Here](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Magic-Items,-Armor-and-Weapons)
+* Train System
+* Colonists Magic Items [See Here](https://github.com/JBurlison/Pandaros.API/wiki/Adding-Magic-Items,-Armor-and-Weapons)
+* Connected Block System (think minecraft stairs/fences the way things connect)
+* Ore Layers
+* Multi-Tier Science
+* Loot Tables
+* Bosses
+* Custom Zombies
+* Individual job cooldowns per colonist
+* New Job Type: Roaming Job can roam around the colony doing job objectives
+* JSON Help menu
+* localization helpers
+* Logger
+* Configuration
+* Player/Colony/Colonist persistent state items.
+* Game Difficulty
+* Happiness Effect/Causes loaders
+* Recipie/Texturemapping/Item creation Code helpers and base classes
+* Animation helper to make meshes move
+* Functioning doors
+
 To make a mod extension you must first create a C# mod project. You can find more information about how to do that [**Here!**](https://github.com/pipliz/ColonySurvival/wiki)
 
 Once you have your project, you need to reference the latest Pandaros.API.dll.
