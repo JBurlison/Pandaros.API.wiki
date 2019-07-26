@@ -22,6 +22,7 @@ API Feature List:
 * Recipie/Texturemapping/Item creation Code helpers and base classes
 * Animation helper to make meshes move
 * Functioning doors
+* Settable Spawn Point - Configurable in the Pandaros.API.json in the world save directory.
 * Local web API at http://127.0.0.1:10984/
     * Query http://127.0.0.1:10984/ for XML OpenAPI doc http://127.0.0.1:10984/Yaml for Yaml open api documentation.
     * This the listen address and port is configurable in the Pandaros.API.json in the world save directory.
